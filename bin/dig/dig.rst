@@ -839,6 +839,22 @@ Files
 
 ``${HOME}/.digrc``
 
+Examples
+~~~~~~~~
+
+Only display the IP address for example.com::
+
+   dig +short example.com
+
+Get the TXT record for example.com::
+
+   dig txt example.com
+
+Query the nameserver f.gtld-servers.net for example.com::
+
+   dig @f.gtld-servers.net example.com 
+
+
 See Also
 ~~~~~~~~
 
